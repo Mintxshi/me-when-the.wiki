@@ -1,1 +1,1 @@
-Welcome to the me-when-the wiki!
+welcome, this is a pretty good place
